@@ -41,7 +41,8 @@ I consider myself a pragmatist[^3] and an eudaimonic[^4] and eclectic individual
 
 ## Also see
 
-* [My biography from the perspective of commercial programming](https://github.com/JohnScience/my_com_projs).
+* [My biography from the perspective of commercial programming](https://github.com/JohnScience/my_com_projs),
+* [Codecards.ai (based on open-source)](https://codercards.ai/@JohnScience).
 
 [^1]: [FFI](https://en.wikipedia.org/wiki/Foreign_function_interface), [WebAssembly](https://webassembly.org/), and stuff. I can write code for nearly any other programming language using Rust.
 [^2]: I love the challenge and to make the seemingly impossible things the reality.
